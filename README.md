@@ -4,9 +4,8 @@ The Pomodoro timer is time which can measure the 25 minutes and 5 minutes, then 
 ## What it does
 The Pomodoro timer can measure the 25 minutes and 5 minutes. It can repeat those measuring process 25 minutes I can focus on something tasl todo and 5 minutes I can take break. If I want to know the time to break or task silently, It can switch the mode  silent mode and active mode. Silent mode can teach the time by only light.
 
-## Why I made it
-（なぜ作ったか：勉強のリズム、スマホを使いたくない理由など。自分の言葉で）
-
+## Why I will make it
+I want to make rhythm of study and task. During study I don't want to disturb the study by smart phone.
 ## Parts
 | Part | Qty | Notes |
 |---|---|---|
