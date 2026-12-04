@@ -1,9 +1,8 @@
 # Pomodoro Timer
-
-（一文で：何を作るか、自分の言葉で）
+The Pomodoro timer is time which can measure the 25 minutes and 5 minutes, then it is useful to use time efficiently. For example, I can study during it is measuring the 25 minutes. And after that measure the 5 minutes to take break. By cycling this steps, I can study or do somethings efficiently.
 
 ## What it does
-（何ができるか：25分集中／5分休憩、ボタン操作、サイレントモードなど。自分の言葉で）
+The Pomodoro timer can measure the 25 minutes and 5 minutes. It can repeat those measuring process 25 minutes I can focus on something tasl todo and 5 minutes I can take break. If I want to know the time to break or task silently, It can switch the mode  silent mode and active mode. Silent mode can teach the time by only light.
 
 ## Why I made it
 （なぜ作ったか：勉強のリズム、スマホを使いたくない理由など。自分の言葉で）
