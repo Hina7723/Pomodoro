@@ -9,7 +9,7 @@ I want to make rhythm of study and task. During study I don't want to disturb th
 ## Parts
 | Part | Qty | Notes |
 |---|---|---|
-| Seeed Studio XIAO RP2040 | 1 | owned |
+| Seeed Studio XIAO RP2040 | 1 | |
 | OLED display 0.96" I2C SSD1306 | 1 | |
 | Tactile button 6x6mm | 3 | start/pause, reset, mode |
 | Active buzzer | 1 | |
@@ -19,20 +19,4 @@ I want to make rhythm of study and task. During study I don't want to disturb th
 | USB-C data cable | 1 | |
 | 3D-printed case | 1 | see cad/ |
 
-Full BOM with prices and links: [bom.csv](bom.csv)
-
-## Wiring
-![Wiring diagram](wiring/wiring.svg)
-
-Connection table: [wiring/wiring.md](wiring/wiring.md)
-
-## How it works
-（仕組み：状態の説明、ファームの動き。自分の言葉で）
-Firmware: [firmware/pomodoro_timer/pomodoro_timer.ino](firmware/pomodoro_timer/pomodoro_timer.ino)
-
-## Case / CAD
-FreeCAD Python script: [cad/pomodoro_case_freecad.py](cad/pomodoro_case_freecad.py)
-Run it in FreeCAD to generate `pomodoro_case.FCStd` and `pomodoro_case.step`.
-
-## What I learned
-（学んだこと・苦労したこと。自分の言葉で）
+Full BOM with prices and links: 
