@@ -1,0 +1,11 @@
+Part,Type,Qty,Unit Price (USD),Line Total (USD),Link,Vendor,Funding,Notes
+Seeed Studio XIAO RP2040,Part,1,3.90,3.90,https://www.seeedstudio.com/Seeed-XIAO-RP2040-p-5026.html,Seeed Studio,Grant,control the timer
+OLED display 0.96 inch SSD1306 I2C (2-pack),Part,1,5.90,5.90,https://item.rakuten.co.jp/yms-parts/yms-oledbw/,Rakuten YMS PARTS,Grant,"show the time; JPY 950 free shipping (1 used + 1 spare)"
+Tact switch 6x6mm (10pcs in kit),Part,1,0.00,0.00,https://item.rakuten.co.jp/yms-parts/yms-raku-set-nyumon/,Rakuten YMS PARTS,Grant,switch the mode; included in electronics starter kit below
+Active buzzer 3.5-5V (in kit),Part,1,0.00,0.00,https://item.rakuten.co.jp/yms-parts/yms-raku-set-nyumon/,Rakuten YMS PARTS,Grant,sound the alarm; included in electronics starter kit below
+LED 5mm red (10pcs in kit),Part,1,0.00,0.00,https://item.rakuten.co.jp/yms-parts/yms-raku-set-nyumon/,Rakuten YMS PARTS,Grant,silent mode indicator; included in electronics starter kit below
+Resistors 330 ohm + 10k ohm (10pcs each in kit),Part,1,0.00,0.00,https://item.rakuten.co.jp/yms-parts/yms-raku-set-nyumon/,Rakuten YMS PARTS,Grant,for LED and pull-up; included in electronics starter kit below
+Electronics starter kit (breadboards + jumper wires 140pcs + buttons + buzzer + LEDs + resistors),Part,1,14.60,14.60,https://item.rakuten.co.jp/yms-parts/yms-raku-set-nyumon/,Rakuten YMS PARTS,Grant,"prototyping; JPY 2350 free shipping; covers tact switches buzzer LEDs and resistors above"
+USB-C data cable,Part,1,5.28,5.28,https://item.rakuten.co.jp/yms-parts/yms-typec-uscfaw1m-1/,Rakuten YMS PARTS,Grant,power and programming
+PLA filament for case 50g,Part,1,1.34,1.34,https://item.rakuten.co.jp/apple-tree-shop/pla-f179/,Rakuten,Grant,3D-printed enclosure
+,,,,31.02,,,Total (within Tier 4 cap of 50 USD; converted at 1 USD = 161 JPY)
