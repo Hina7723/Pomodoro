@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="520" viewBox="0 0 760 520" font-family="sans-serif" font-size="13">
+  <rect width="760" height="520" fill="#ffffff"/>
+  <text x="380" y="26" text-anchor="middle" font-size="17" font-weight="bold">Pomodoro Timer - Wiring Diagram</text>
+
+  <!-- XIAO center -->
+  <rect x="310" y="180" width="140" height="170" rx="8" fill="#eef4ff" stroke="#33517d" stroke-width="2"/>
+  <text x="380" y="205" text-anchor="middle" font-weight="bold">XIAO RP2040</text>
+  <text x="322" y="232">D4</text><text x="322" y="256">D5</text>
+  <text x="322" y="290">3V3</text><text x="322" y="314">GND</text>
+  <text x="438" y="232" text-anchor="end">D0</text><text x="438" y="256" text-anchor="end">D1</text>
+  <text x="438" y="280" text-anchor="end">D2</text><text x="438" y="304" text-anchor="end">D3</text>
+  <text x="438" y="328" text-anchor="end">D6</text>
+
+  <!-- OLED top-left -->
+  <rect x="60" y="70" width="130" height="90" rx="8" fill="#fdf6e3" stroke="#8a6d1a" stroke-width="2"/>
+  <text x="125" y="92" text-anchor="middle" font-weight="bold">OLED SSD1306</text>
+  <text x="70" y="114">SDA</text><text x="70" y="132">SCL</text>
+  <text x="70" y="150">VCC</text><text x="150" y="150">GND</text>
+
+  <!-- Buttons left -->
+  <rect x="60" y="220" width="130" height="34" rx="6" fill="#eafbea" stroke="#2e6b2e" stroke-width="2"/>
+  <text x="125" y="242" text-anchor="middle">Button START (D0)</text>
+  <rect x="60" y="266" width="130" height="34" rx="6" fill="#eafbea" stroke="#2e6b2e" stroke-width="2"/>
+  <text x="125" y="288" text-anchor="middle">Button RESET (D1)</text>
+  <rect x="60" y="312" width="130" height="34" rx="6" fill="#eafbea" stroke="#2e6b2e" stroke-width="2"/>
+  <text x="125" y="334" text-anchor="middle">Button MODE (D2)</text>
+
+  <!-- Buzzer right -->
+  <rect x="570" y="200" width="130" height="44" rx="8" fill="#fdeeee" stroke="#8d3333" stroke-width="2"/>
+  <text x="635" y="220" text-anchor="middle" font-weight="bold">Buzzer</text>
+  <text x="580" y="238">+ (D3)</text><text x="650" y="238">-</text>
+
+  <!-- LED right -->
+  <rect x="570" y="290" width="130" height="60" rx="8" fill="#f3eafd" stroke="#5b3a8e" stroke-width="2"/>
+  <text x="635" y="312" text-anchor="middle" font-weight="bold">LED</text>
+  <text x="580" y="332">D6 - 330ohm - +leg</text>
+  <text x="580" y="348">-leg to GND</text>
+
+  <!-- wires OLED -->
+  <line x1="95" y1="110" x2="310" y2="228" stroke="#2563eb" stroke-width="2"/>
+  <line x1="95" y1="128" x2="310" y2="252" stroke="#2563eb" stroke-width="2"/>
+  <line x1="80" y1="146" x2="310" y2="286" stroke="#dc2626" stroke-width="2"/>
+  <!-- buttons -->
+  <line x1="190" y1="237" x2="310" y2="228" stroke="#16a34a" stroke-width="2"/>
+  <line x1="190" y1="283" x2="310" y2="252" stroke="#16a34a" stroke-width="2" transform="translate(0,6)"/>
+  <line x1="190" y1="329" x2="310" y2="276" stroke="#16a34a" stroke-width="2"/>
+  <!-- buzzer / LED -->
+  <line x1="450" y1="300" x2="570" y2="222" stroke="#dc2626" stroke-width="2"/>
+  <line x1="450" y1="324" x2="570" y2="328" stroke="#7c3aed" stroke-width="2"/>
+
+  <!-- GND rail -->
+  <line x1="60" y1="440" x2="700" y2="440" stroke="#555" stroke-width="3"/>
+  <text x="380" y="462" text-anchor="middle" font-weight="bold">GND (common rail): OLED GND, all buttons, buzzer -, LED -</text>
+  <line x1="170" y1="160" x2="170" y2="440" stroke="#555" stroke-width="2"/>
+  <line x1="125" y1="254" x2="125" y2="440" stroke="#555" stroke-width="2"/>
+  <line x1="125" y1="300" x2="125" y2="440" stroke="#555" stroke-width="2"/>
+  <line x1="125" y1="346" x2="125" y2="440" stroke="#555" stroke-width="2"/>
+  <line x1="660" y1="244" x2="660" y2="440" stroke="#555" stroke-width="2"/>
+  <line x1="640" y1="350" x2="640" y2="440" stroke="#555" stroke-width="2"/>
+  <line x1="380" y1="350" x2="380" y2="440" stroke="#555" stroke-width="2"/>
+
+  <text x="60" y="500">Red = 3V3 power, Gray = GND, Blue = I2C (SDA/SCL), Green = buttons, Purple = LED</text>
+</svg>
