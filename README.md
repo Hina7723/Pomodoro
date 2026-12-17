@@ -6,6 +6,7 @@ The Pomodoro timer can measure the 25 minutes and 5 minutes. It can repeat those
 
 ## Why I will make it
 I want to make rhythm of study and task. During study I don't want to disturb the study by smart phone.
+
 ## Parts
 | Part | Qty | Notes |
 |---|---|---|
@@ -19,19 +20,9 @@ I want to make rhythm of study and task. During study I don't want to disturb th
 | USB-C data cable | 1 | |
 | 3D-printed case | 1 | see cad/ |
 
-Full BOM with prices and links: 
-# Pomodoro Timer
+Full BOM with prices and links:![List](Pomodoro/bom.csv)
 
-## 概要
-[どんなタイマーか]
-
-## 作る理由
-[なぜ作りたいか]
-
-## 機能と使い方
-[25分と5分、回数、勉強の合計、静音モード、3つのボタンの操作]
-
-## 全体の3Dモデル
+## 3D model of Case
 ![ケース](images/case.png)
 
 ## 回路図
@@ -42,10 +33,3 @@ Full BOM with prices and links:
 
 ## 配線図
 ![配線図](images/wiring.svg)
-
-## 部品表
-[部品名、数量、価格、購入リンクの表]
-[bom.csv](bom.csv)
-
-## 組み立てと書き込みの方法
-[組み立て順、必要なライブラリ、XIAOへの書き込み手順]
