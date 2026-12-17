@@ -20,3 +20,32 @@ I want to make rhythm of study and task. During study I don't want to disturb th
 | 3D-printed case | 1 | see cad/ |
 
 Full BOM with prices and links: 
+# Pomodoro Timer
+
+## 概要
+[どんなタイマーか]
+
+## 作る理由
+[なぜ作りたいか]
+
+## 機能と使い方
+[25分と5分、回数、勉強の合計、静音モード、3つのボタンの操作]
+
+## 全体の3Dモデル
+![ケース](images/case.png)
+
+## 回路図
+![回路図](images/schematic.png)
+
+## 基板
+![基板](images/pcb.png)
+
+## 配線図
+![配線図](images/wiring.svg)
+
+## 部品表
+[部品名、数量、価格、購入リンクの表]
+[bom.csv](bom.csv)
+
+## 組み立てと書き込みの方法
+[組み立て順、必要なライブラリ、XIAOへの書き込み手順]
